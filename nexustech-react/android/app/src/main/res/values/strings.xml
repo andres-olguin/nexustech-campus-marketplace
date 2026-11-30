@@ -2,6 +2,6 @@
 <resources>
     <string name="app_name">NexusTech</string>
     <string name="title_activity_main">NexusTech</string>
-    <string name="package_name">cl.unab.nexustech</string>
-    <string name="custom_url_scheme">cl.unab.nexustech</string>
+    <string name="package_name">com.nexustech.campus</string>
+    <string name="custom_url_scheme">com.nexustech.campus</string>
 </resources>
